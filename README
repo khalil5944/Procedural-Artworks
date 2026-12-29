@@ -1,4 +1,3 @@
-
 # Procedural Artworks
 
 A collection of original generative artworks created with Python.
@@ -21,6 +20,7 @@ The projects explore techniques such as:
 ## Artworks
 
 ### 1. Tsukiyo
+
 A Japanese-inspired moonlit landscape featuring a pagoda, Mount Fuji, cherry blossom trees, and a samurai.
 
 **Technologies:** Python, NumPy, Pygame
@@ -28,6 +28,7 @@ A Japanese-inspired moonlit landscape featuring a pagoda, Mount Fuji, cherry blo
 ![Tsukiyo](artworks/tsukiyo/tsukiyo.png)
 
 ### 2. Fantasy Creatures
+
 A fantasy-themed artwork featuring mythical creatures.
 
 **Technologies:** Python, NumPy, Pygame
